@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>Sunrise Care Clinic - Animated Demo Website</title>
+<title>Sunrise Care Clinic | Care Made Simple</title>
 <meta name="description" content="A demo clinic website with online booking and a simple AI follow up flow. Made by AI Systems by Shajahan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -310,6 +310,45 @@ footer a{font-weight:700;color:var(--teal-deep);text-decoration:none;padding:6px
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none}
 }
+
+/* ===== Sunrise Care Clinic: refreshed professional visual system ===== */
+:root{color-scheme:light;--bg:#f7fbfc;--bg2:#e8f7f5;--card:#fff;--ink:#102b43;--muted:#526879;--teal:#078f88;--teal-deep:#075b60;--mint:#d8f3ed;--coral:#ff625c;--coral-soft:#ffe9e6;--sun:#ffbd45;--line:#d8e6eb;--shadow:0 18px 46px rgba(15,58,77,.11);--radius:22px}
+@media(prefers-color-scheme:dark){:root{--bg:#f7fbfc;--bg2:#e8f7f5;--card:#fff;--ink:#102b43;--muted:#526879;--teal:#078f88;--teal-deep:#075b60;--mint:#d8f3ed;--coral:#ff625c;--coral-soft:#ffe9e6;--line:#d8e6eb;--shadow:0 18px 46px rgba(15,58,77,.11)}}
+body{background:var(--bg);color:var(--ink)}
+.demo-bar{background:#075b60;color:#efffff;padding:7px 16px;font-size:.78rem}
+nav{background:rgba(255,255,255,.91);border-bottom:1px solid #e1edf0;box-shadow:0 4px 22px rgba(12,53,70,.045)}
+.nav-in{padding:9px 0}.logo{color:#102b43}.logo-mark{border-radius:50%;background:linear-gradient(135deg,#0aa99b,#087b83)}
+.nav-links a{color:#294457;font-size:.88rem}.nav-links a:hover{background:#e3f7f3;color:#075b60}
+.hero{padding:46px 0 22px;background:linear-gradient(115deg,#f2fbfa 0%,#fff 52%,#e8f7f5 100%)}
+.hero-grid{grid-template-columns:.88fr 1.22fr;gap:34px}.hero h1{font-size:clamp(2.65rem,5.1vw,4.25rem);color:#102b43;margin:18px 0 14px}.lead{font-size:1rem;color:#405a6d;max-width:32rem}
+.pill{background:#e2f6f1;border-color:#c8ebe4;color:#075b60}.hero-img{border-radius:28px;aspect-ratio:1.48;box-shadow:0 22px 55px rgba(11,69,78,.18)}
+.float-card{border-radius:16px;box-shadow:0 12px 30px rgba(11,69,78,.13)}
+.btn{font-size:.9rem;padding:12px 21px}.btn-coral{background:linear-gradient(135deg,#ff6d60,#f45150);box-shadow:0 10px 24px rgba(244,81,80,.22)}.btn-ghost{background:#fff;border-color:#0b958c;color:#12364a}.btn-teal{background:#078f88}
+.stats{gap:10px}.stat{border-radius:15px;padding:13px 14px;box-shadow:0 7px 18px rgba(15,58,77,.055)}.stat b{color:#087f7b;font-size:1.35rem}
+.marquee{margin:32px 0 0;transform:none;background:#fff;color:#18394d;border-block:1px solid #e2edef;padding:12px 0}.mq-track{animation-duration:34s}.mq-track i{color:#0a9a91}
+section{padding:66px 0 12px}.sec-head{margin-bottom:30px}.kicker{color:#078f88;font-size:.76rem}.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.55rem);color:#102b43}.sec-head p{font-size:.96rem;color:#5b7180}
+.svc-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.svc{border:1px solid #e0eaee;border-radius:17px;padding:21px;box-shadow:0 5px 16px rgba(14,56,76,.055);transition:transform .35s,box-shadow .35s,border-color .35s}.svc:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(14,56,76,.12);border-color:#91d9ce}.svc-icon{width:48px;height:48px;border-radius:15px}.svc h3{font-size:1.08rem}.svc p{font-size:.88rem}.svc .meta{font-size:.82rem}.svc .meta a{color:#078f88}
+#booking{background:linear-gradient(110deg,#effaf8,#f8fcfd 55%,#eaf7f6);padding:62px 0 58px;margin-top:42px}.book-grid{grid-template-columns:.8fr 1.2fr;gap:20px;align-items:stretch}.book-side{border-radius:22px;padding:28px;background:linear-gradient(145deg,#0b8f88,#075b60)}.book-side h3{font-size:1.55rem}.steps{gap:14px}.book-card{border-radius:22px;padding:26px;box-shadow:0 14px 34px rgba(14,56,76,.09)}.chip{font-size:.84rem;padding:9px 14px}.day-chip{border-radius:13px}.book-summary{background:#e8f7f4}
+/* The AI follow-up section intentionally retains its original HTML structure, wording, timeline, chat UI and behaviour. Only its palette is updated. */
+#followup{background:radial-gradient(ellipse at 4% 95%,rgba(20,174,160,.23),transparent 34%),linear-gradient(135deg,#075b60 0%,#064b55 55%,#073b4b 100%);color:#f3fffd;padding:64px 0 54px;margin-top:0;position:relative;overflow:hidden}
+#followup::before{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(151,241,223,.18);border-radius:50%;left:-250px;bottom:-300px;box-shadow:0 0 0 34px rgba(151,241,223,.035),0 0 0 70px rgba(151,241,223,.025);pointer-events:none}
+#followup .wrap{position:relative;z-index:1}#followup .kicker{color:#a5f1d9}#followup .sec-head h2{color:#fff}#followup .sec-head p{color:#d0e8e7}
+#followup .timeline::before{background:rgba(194,236,228,.28)}#followup .timeline .fill{background:linear-gradient(#8ef0c9,#ff8b75)}#followup .t-item::before{background:#075b60;border-color:#91dccc}#followup .t-item.in::before{background:#ffbd45;border-color:#a4f3d8}#followup .t-item .when{color:#a5f1d9}#followup .t-item h3{color:#fff}#followup .t-item p{color:#d2e8e7}
+#followup .phone{background:#083d48;border-color:rgba(190,238,230,.3);box-shadow:0 22px 55px rgba(0,0,0,.2)}#followup .phone-screen{background:#0d5360}#followup .chat-head{background:#063d49;color:#fff}#followup .chat-head small{color:#b9e9df}#followup .msg.bot{background:#e9f8f5;color:#173d4a;border-color:rgba(255,255,255,.3)}#followup .msg.user{background:#08a99e;color:#fff}#followup .msg .tag{background:#c9f1e7;color:#075b60}#followup .choice{background:transparent;color:#c6f6e9;border-color:#6be0c6}#followup .choice:hover{background:#08a99e;color:#fff}#followup .chat-note{color:#c5e5e2}#followup .btn-coral{background:linear-gradient(135deg,#ff7969,#ff625c)}
+#doctors{padding-top:68px}.doc-grid{gap:14px}.doc{border-radius:18px;padding:24px 20px;border-color:#e0eaee;box-shadow:0 6px 18px rgba(14,56,76,.055)}.doc .spec{color:#078f88}.doc .time{background:#eaf7f5;color:#31566a}
+#reviews{background:#effaf8;padding:55px 0 40px;margin-top:40px}.rev-card{border-radius:18px;padding:20px;box-shadow:0 6px 18px rgba(14,56,76,.06);border-color:#e0eaee}.rev-card p{color:#506878}
+#faq{padding-top:62px}.faq{gap:10px}details{border-radius:14px;border-color:#e0eaee;box-shadow:0 3px 10px rgba(14,56,76,.04)}summary{font-size:.93rem}details[open]{border-color:#9bded4}details p{font-size:.92rem}
+.cta{margin:62px 0 0;border-radius:24px;padding:42px 26px;background:linear-gradient(110deg,#0b958d,#075b60)}.cta p{color:#d6f4ee}.cta .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5);color:#fff}
+footer{padding:38px 0 84px;background:#f2f8fa;margin-top:30px}.foot-note{border-color:#dce9ec}.fab{background:#ff625c;box-shadow:0 12px 28px rgba(244,81,80,.28)}
+/* Help tabs and forms */
+.help-section{display:grid;grid-template-columns:.62fr 1.38fr;gap:30px;align-items:center;padding:30px 0 18px;margin-top:40px;border-radius:28px;background:linear-gradient(120deg,#e9faf7,#f5fbfc 65%,#e7f6f4);overflow:hidden}
+.help-intro{padding:24px 10px 24px 28px;position:relative}.help-bubble{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#07988f;color:white;font-size:1.5rem;box-shadow:0 10px 24px rgba(7,143,136,.2);margin-bottom:15px}.help-intro h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:8px 0 12px}.help-intro p{color:#536d7d;max-width:22rem}.help-decoration{display:flex;gap:14px;color:#9bded4;font-size:2.5rem;margin-top:14px;opacity:.8}
+.help-panel{background:#fff;border:1px solid #dce9ec;border-radius:18px;padding:9px;box-shadow:0 12px 32px rgba(15,58,77,.09);margin-right:16px;min-width:0}.help-tabs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:10px}.help-tab{border:0;border-radius:10px;background:#edf3f5;color:#23465a;font-weight:800;padding:11px 8px;min-height:46px;transition:background .25s,color .25s,transform .25s}.help-tab:hover{transform:translateY(-2px)}.help-tab.active{background:linear-gradient(110deg,#0b958d,#075b60);color:#fff;box-shadow:0 7px 15px rgba(7,143,136,.18)}.help-form-panel{padding:5px 7px 7px}.help-form-panel[hidden]{display:none}.help-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.help-form label{display:block;font-size:.78rem;font-weight:800;color:#27485b;min-width:0}.help-form label.wide,.help-form .wide{grid-column:1/-1}.help-form input:not([type=radio]),.help-form select,.help-form textarea{display:block;width:100%;margin-top:5px;border:1px solid #ccdce2;border-radius:9px;padding:10px 11px;background:#fbfdfe;color:#18394d;font:500 .84rem "Plus Jakarta Sans",sans-serif;outline:none;min-height:42px;transition:border-color .2s,box-shadow .2s}.help-form textarea{resize:vertical;min-height:76px}.help-form input:focus,.help-form select:focus,.help-form textarea:focus{border-color:#07988f;box-shadow:0 0 0 3px rgba(7,152,143,.12)}.form-submit{display:flex;align-items:center;justify-content:space-between;gap:10px}.form-submit .btn{min-width:170px}.form-feedback{font-size:.8rem;font-weight:700;color:#078f88}.form-demo-note{font-size:.72rem;color:#718592;padding:4px 7px 0}.rating-field{border:0;padding:0;margin:0;min-width:0}.rating-field legend{font-size:.8rem;font-weight:800;color:#27485b;margin-bottom:8px}.rating-buttons{display:flex;flex-wrap:wrap;gap:8px}.rating-buttons label{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;border:1px solid #d8e6eb;border-radius:10px;padding:7px 12px;min-width:72px;cursor:pointer;background:#fbfdfe}.rating-buttons input{position:absolute;opacity:0;inset:0;cursor:pointer}.rating-buttons span{color:#f5a900;letter-spacing:1px}.rating-buttons small{font-size:.67rem;color:#5d7481}.rating-buttons label:has(input:checked){border-color:#07988f;background:#e8f7f4;box-shadow:0 0 0 2px rgba(7,152,143,.12)}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr 1fr}.book-grid{grid-template-columns:.8fr 1.2fr}.help-section{grid-template-columns:1fr;gap:8px}.help-intro{padding:20px 24px 0}.help-decoration{display:none}.help-panel{margin:0 16px 16px}}
+@media(max-width:700px){.hero-grid,.book-grid,.follow-grid{grid-template-columns:1fr}.hero{padding-top:32px}.hero-grid{gap:28px}.hero-img{aspect-ratio:1.35}.svc-grid,.doc-grid{grid-template-columns:1fr 1fr}.help-form{grid-template-columns:1fr}.help-form label.wide,.help-form .wide{grid-column:auto}.help-section{margin-inline:-8px;border-radius:20px}.help-tabs{grid-template-columns:1fr 1fr}.help-tab{font-size:.78rem}.form-submit{align-items:stretch;flex-direction:column}.form-submit .btn{width:100%}#followup{padding:54px 0 44px}}
+@media(max-width:520px){.svc-grid,.doc-grid{grid-template-columns:1fr}.hero h1{font-size:2.7rem}.stats{gap:7px}.stat{padding:10px 8px}.stat b{font-size:1.1rem}.help-panel{padding:7px}.help-intro{padding-inline:18px}.rating-buttons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.rating-buttons label{min-width:0;padding:7px 2px}.rating-buttons span{font-size:.68rem}.rating-buttons small{font-size:.58rem}.help-tab{padding:9px 5px;font-size:.72rem}}
+@media(prefers-reduced-motion:reduce){.help-tab:hover{transform:none}}
+
 </style>
 </head>
 <body>
@@ -331,6 +370,7 @@ footer a{font-weight:700;color:var(--teal-deep);text-decoration:none;padding:6px
       <a href="#followup">How follow up works</a>
       <a href="#doctors">Doctors</a>
       <a href="#faq">Questions</a>
+      <a href="#need-help">Need help?</a>
     </div>
     <a class="btn btn-coral nav-book" href="#booking">Book a visit</a>
   </div>
@@ -529,6 +569,49 @@ footer a{font-weight:700;color:var(--teal-deep);text-decoration:none;padding:6px
       <details class="reveal"><summary>Can a real clinic use a site like this?</summary><p>Yes. The same flow can be set up with a real clinic name, real doctors, real timings and a real phone number for messages. The demo shows the shape. The real site uses real details.</p></details>
       <details class="reveal"><summary>What if a patient does not use chat?</summary><p>They can still call or walk in. The chat is one more easy door, not the only door. Every booking, from any door, lands in one place for the front desk.</p></details>
     </div>
+
+    <section class="help-section" id="need-help" aria-labelledby="helpTitle">
+      <div class="help-intro reveal left">
+        <span class="help-bubble" aria-hidden="true">✉</span>
+        <span class="kicker">We are here for you</span>
+        <h2 id="helpTitle">Need a little help?</h2>
+        <p>Send us an enquiry or tell us how your visit went. We’re happy to hear from you.</p>
+        <div class="help-decoration" aria-hidden="true"><span>✚</span><span>✿</span></div>
+      </div>
+      <div class="help-panel reveal right">
+        <div class="help-tabs" role="tablist" aria-label="Contact forms">
+          <button class="help-tab active" id="enquiryTab" type="button" role="tab" aria-selected="true" aria-controls="enquiryPanel">✉ &nbsp; Send an enquiry</button>
+          <button class="help-tab" id="feedbackTab" type="button" role="tab" aria-selected="false" aria-controls="feedbackPanel">☆ &nbsp; How was your visit?</button>
+        </div>
+        <div class="help-form-panel active" id="enquiryPanel" role="tabpanel" aria-labelledby="enquiryTab">
+          <form id="enquiryForm" class="help-form">
+            <label>Your name<input name="name" type="text" placeholder="Your name" autocomplete="name" required></label>
+            <label>Mobile number<input name="mobile" type="tel" placeholder="Mobile number" autocomplete="tel" pattern="[0-9+() -]{7,18}" required></label>
+            <label>Email address<input name="email" type="email" placeholder="Email address" autocomplete="email" required></label>
+            <label class="wide">Select a service<select name="service" required><option value="">Select a service</option><option>General visit</option><option>Dental care</option><option>Skin care</option><option>Child care</option><option>Health check</option><option>Follow up visit</option><option>Other</option></select></label>
+            <label class="wide">Your enquiry<textarea name="message" rows="3" placeholder="Your enquiry (for example: timings, services, doctor, etc.)" required></textarea></label>
+            <div class="wide form-submit"><p class="form-feedback" aria-live="polite"></p><button class="btn btn-coral" type="submit">Send enquiry &nbsp; →</button></div>
+          </form>
+          <p class="form-demo-note">Demo only. Your details stay on this page and are not sent or stored.</p>
+        </div>
+        <div class="help-form-panel" id="feedbackPanel" role="tabpanel" aria-labelledby="feedbackTab" hidden>
+          <form id="feedbackForm" class="help-form">
+            <label>Your name<input name="name" type="text" placeholder="Your name" autocomplete="name" required></label>
+            <label>Visit type<select name="visit" required><option value="">Select visit type</option><option>General visit</option><option>Dental care</option><option>Skin care</option><option>Child care</option><option>Health check</option><option>Follow up visit</option></select></label>
+            <fieldset class="wide rating-field"><legend>How would you rate your visit?</legend><div class="rating-buttons" role="radiogroup" aria-label="Visit rating">
+              <label><input type="radio" name="rating" value="1" required><span>★</span><small>Poor</small></label>
+              <label><input type="radio" name="rating" value="2"><span>★★</span><small>Fair</small></label>
+              <label><input type="radio" name="rating" value="3"><span>★★★</span><small>Good</small></label>
+              <label><input type="radio" name="rating" value="4"><span>★★★★</span><small>Very good</small></label>
+              <label><input type="radio" name="rating" value="5"><span>★★★★★</span><small>Excellent</small></label>
+            </div></fieldset>
+            <label class="wide">Tell us about your experience<textarea name="feedback" rows="3" placeholder="Share your feedback with us..." required></textarea></label>
+            <div class="wide form-submit"><p class="form-feedback" aria-live="polite"></p><button class="btn btn-coral" type="submit">Submit feedback &nbsp; →</button></div>
+          </form>
+          <p class="form-demo-note">Demo only. Your feedback is not sent or stored.</p>
+        </div>
+      </div>
+    </section>
 
     <div class="cta reveal zoom">
       <span class="ring" style="width:340px;height:340px;top:-170px;left:-120px"></span>
@@ -940,6 +1023,31 @@ var chatSeen = new IntersectionObserver(function(entries){
   });
 },{threshold:0.35});
 chatSeen.observe(document.querySelectorAll("[data-chat]")[0]);
+
+/* Enquiry / visit-feedback tabs and local demo submissions */
+var enquiryTab=document.getElementById("enquiryTab"), feedbackTab=document.getElementById("feedbackTab");
+var enquiryPanel=document.getElementById("enquiryPanel"), feedbackPanel=document.getElementById("feedbackPanel");
+function activateHelpTab(which){
+  var enquiry=which==="enquiry";
+  enquiryTab.classList.toggle("active",enquiry); feedbackTab.classList.toggle("active",!enquiry);
+  enquiryTab.setAttribute("aria-selected",String(enquiry)); feedbackTab.setAttribute("aria-selected",String(!enquiry));
+  enquiryPanel.hidden=!enquiry; feedbackPanel.hidden=enquiry;
+  enquiryPanel.classList.toggle("active",enquiry); feedbackPanel.classList.toggle("active",!enquiry);
+}
+enquiryTab.addEventListener("click",function(){activateHelpTab("enquiry")});
+feedbackTab.addEventListener("click",function(){activateHelpTab("feedback")});
+function localDemoSubmit(form,message){
+  form.addEventListener("submit",function(event){
+    event.preventDefault();
+    if(!form.reportValidity()) return;
+    var note=form.querySelector(".form-feedback");
+    note.textContent=message;
+    form.reset();
+  });
+}
+localDemoSubmit(document.getElementById("enquiryForm"),"Thank you! Your enquiry demo has been completed. Nothing was sent.");
+localDemoSubmit(document.getElementById("feedbackForm"),"Thank you for your feedback. This demo does not send or store responses.");
+
 })();
 </script>
 </body>
