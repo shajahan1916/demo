@@ -424,7 +424,9 @@ footer a:hover{text-decoration:underline}
     <div class="wrap nav-in">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>Spice Route Kitchen<small>Sample restaurant</small></span></a>
       <div class="nav-links">
+        <a href="#story">Our story</a>
         <a href="#menu">Menu</a>
+        <a href="#chefs">Our chefs</a>
         <a href="#book">Book or order</a>
         <a href="#chat">Chat demo</a>
         <a href="#reviews">Reviews</a>
@@ -602,6 +604,30 @@ footer a{color:var(--green)}
 .btn,.dish,.menu-tab,.pick-chip,.chat-chip{transition:all .28s cubic-bezier(.22,.61,.21,1)}
 </style>
 
+
+<!-- PREMIUM STORY + CHEF SECTIONS: additive only; original interactive sections remain intact -->
+<section id="story" class="premium-story">
+  <div class="wrap story-layout">
+    <div class="story-photo" role="img" aria-label="Warm Indian restaurant dining room"><div class="story-photo-caption"><span>THE SPICE ROUTE EXPERIENCE</span><strong>Made with warmth.<br>Served with heart.</strong></div></div>
+    <div class="story-copy" data-reveal="right">
+      <p class="kicker">A little about us</p><h2>Our Story, Our Flavours</h2>
+      <p>Spice Route Kitchen brings the warmth of Hyderabad to every table. From slow-cooked biryanis to much-loved Indian classics, every plate celebrates generous hospitality and memorable flavour.</p>
+      <div class="story-points"><span>✦ Authentic recipes</span><span>✦ Fresh ingredients</span><span>✦ Warm hospitality</span></div>
+      <a class="btn btn-saffron" href="#menu">Explore our menu <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="story-stats" aria-label="Restaurant highlights"><div><b>1,200+</b><span>Happy guests</span></div><div><b>50+</b><span>Signature dishes</span></div><div><b>7 days</b><span>Open every week</span></div><div><b>4.8/5</b><span>Guest rating</span></div></div>
+  </div>
+</section>
+<section id="chefs" class="premium-chefs section-alt">
+ <div class="wrap"><div class="section-head" data-reveal><p class="kicker">The people behind the flavour</p><h2>Meet Our Chefs</h2><p>Passion, craft and a deep respect for the flavours that make every meal special.</p></div>
+  <div class="chef-grid">
+   <article class="chef-card" data-reveal><div class="chef-avatar chef-one" aria-hidden="true">AR</div><h3>Chef Arjun Rao</h3><p>Head Chef</p><small>20+ years of culinary experience</small></article>
+   <article class="chef-card" data-reveal><div class="chef-avatar chef-two" aria-hidden="true">IM</div><h3>Chef Imran</h3><p>Tandoor Master</p><small>Grill &amp; tandoor specialist</small></article>
+   <article class="chef-card" data-reveal><div class="chef-avatar chef-three" aria-hidden="true">KV</div><h3>Chef Kavya</h3><p>Pastry Chef</p><small>Desserts &amp; sweet creations</small></article>
+  </div>
+ </div>
+</section>
+
 <!-- MENU -->
 <section id="menu" class="section-alt">
   <div class="wrap">
@@ -619,94 +645,94 @@ footer a{color:var(--green)}
     </div>
     <div class="menu-grid" id="menuGrid">
       <article class="dish" data-cat="starters" data-reveal>
-        <div class="dish-art" style="--c1:#f6c453;--c2:#e59a2f;--food:#f2b544"><img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Crispy Corn" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span><span class="dish-tag">Kids like it</span></div>
+        <div class="dish-art" style="--c1:#f6c453;--c2:#e59a2f;--food:#f2b544"><img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Crispy Corn" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span><span class="dish-tag">Kids like it</span></div>
         <div class="dish-body"><h3>Crispy Corn</h3><p>Sweet corn, lightly fried with salt and pepper. Crunchy and not too spicy.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Mild <span>&middot;</span> Serves 2</div>
-        <div class="dish-foot"><span class="price">&#8377;220</span><button type="button" class="add-btn" data-name="Crispy Corn" data-price="220">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 220">&#8377;220</span><button type="button" class="add-btn" data-name="Crispy Corn" data-price="220">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="starters" data-reveal>
-        <div class="dish-art" style="--c1:#d95f43;--c2:#a52a1a;--food:#b83a1e"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Chicken 65" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot nonveg"><i></i></span><span class="dish-tag">Most ordered</span></div>
+        <div class="dish-art" style="--c1:#d95f43;--c2:#a52a1a;--food:#b83a1e"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Chicken 65" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot nonveg"><i></i></span><span class="dish-tag">Most ordered</span></div>
         <div class="dish-body"><h3>Chicken 65</h3><p>Small chicken pieces with curry leaves and red chilli. Hot and full of taste.</p>
         <div class="dish-meta"><span class="spice">&#9679;&#9679;&#9679;</span> Spicy <span>&middot;</span> Serves 2</div>
-        <div class="dish-foot"><span class="price">&#8377;320</span><button type="button" class="add-btn" data-name="Chicken 65" data-price="320">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 320">&#8377;320</span><button type="button" class="add-btn" data-name="Chicken 65" data-price="320">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="starters" data-reveal>
-        <div class="dish-art" style="--c1:#f2a65a;--c2:#d97b2f;--food:#e8933f"><img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Paneer Tikka" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#f2a65a;--c2:#d97b2f;--food:#e8933f"><img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Paneer Tikka" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Paneer Tikka</h3><p>Soft paneer with capsicum and onion, cooked in the tandoor with mild spices.</p>
         <div class="dish-meta"><span class="spice">&#9679;&#9679;</span> Medium <span>&middot;</span> Serves 2</div>
-        <div class="dish-foot"><span class="price">&#8377;280</span><button type="button" class="add-btn" data-name="Paneer Tikka" data-price="280">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 280">&#8377;280</span><button type="button" class="add-btn" data-name="Paneer Tikka" data-price="280">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="main" data-reveal>
-        <div class="dish-art" style="--c1:#eda93e;--c2:#c97a1d;--food:#e59a2f"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Chicken Biryani" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot nonveg"><i></i></span><span class="dish-tag">Most ordered</span></div>
+        <div class="dish-art" style="--c1:#eda93e;--c2:#c97a1d;--food:#e59a2f"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Chicken Biryani" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot nonveg"><i></i></span><span class="dish-tag">Most ordered</span></div>
         <div class="dish-body"><h3>Chicken Biryani</h3><p>Layered rice with chicken, served with raita and mirchi ka salan. Our house special.</p>
         <div class="dish-meta"><span class="spice">&#9679;&#9679;</span> Medium <span>&middot;</span> Serves 1 to 2</div>
-        <div class="dish-foot"><span class="price">&#8377;340</span><button type="button" class="add-btn" data-name="Chicken Biryani" data-price="340">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 340">&#8377;340</span><button type="button" class="add-btn" data-name="Chicken Biryani" data-price="340">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="main" data-reveal>
-        <div class="dish-art" style="--c1:#c97a1d;--c2:#8c4a12;--food:#b06a1e"><img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Mutton Biryani" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot nonveg"><i></i></span></div>
+        <div class="dish-art" style="--c1:#c97a1d;--c2:#8c4a12;--food:#b06a1e"><img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Mutton Biryani" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot nonveg"><i></i></span></div>
         <div class="dish-body"><h3>Mutton Biryani</h3><p>Tender mutton pieces cooked slowly with rice and whole spices. Rich and filling.</p>
         <div class="dish-meta"><span class="spice">&#9679;&#9679;</span> Medium <span>&middot;</span> Serves 1 to 2</div>
-        <div class="dish-foot"><span class="price">&#8377;420</span><button type="button" class="add-btn" data-name="Mutton Biryani" data-price="420">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 420">&#8377;420</span><button type="button" class="add-btn" data-name="Mutton Biryani" data-price="420">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="main" data-reveal>
-        <div class="dish-art" style="--c1:#e8834f;--c2:#c25e2e;--food:#d97b3f"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Butter Chicken" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot nonveg"><i></i></span></div>
+        <div class="dish-art" style="--c1:#e8834f;--c2:#c25e2e;--food:#d97b3f"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Butter Chicken" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot nonveg"><i></i></span></div>
         <div class="dish-body"><h3>Butter Chicken</h3><p>Chicken in a smooth tomato and butter gravy. Goes well with butter naan.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Mild <span>&middot;</span> Serves 2</div>
-        <div class="dish-foot"><span class="price">&#8377;360</span><button type="button" class="add-btn" data-name="Butter Chicken" data-price="360">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 360">&#8377;360</span><button type="button" class="add-btn" data-name="Butter Chicken" data-price="360">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="main" data-reveal>
-        <div class="dish-art" style="--c1:#f2a65a;--c2:#e07b39;--food:#eda93e"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Paneer Butter Masala" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#f2a65a;--c2:#e07b39;--food:#eda93e"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Paneer Butter Masala" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Paneer Butter Masala</h3><p>Paneer cubes in a creamy tomato gravy. A family favourite with naan or rice.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Mild <span>&middot;</span> Serves 2</div>
-        <div class="dish-foot"><span class="price">&#8377;300</span><button type="button" class="add-btn" data-name="Paneer Butter Masala" data-price="300">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 300">&#8377;300</span><button type="button" class="add-btn" data-name="Paneer Butter Masala" data-price="300">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="main" data-reveal>
-        <div class="dish-art" style="--c1:#f6c453;--c2:#d9a441;--food:#f2c14e"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Dal Tadka" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#f6c453;--c2:#d9a441;--food:#f2c14e"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Dal Tadka" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Dal Tadka</h3><p>Yellow dal with a garlic and ghee tadka on top. Simple, warm and homely.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Mild <span>&middot;</span> Serves 2</div>
-        <div class="dish-foot"><span class="price">&#8377;240</span><button type="button" class="add-btn" data-name="Dal Tadka" data-price="240">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 240">&#8377;240</span><button type="button" class="add-btn" data-name="Dal Tadka" data-price="240">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="main" data-reveal>
-        <div class="dish-art" style="--c1:#a8c686;--c2:#6f9e57;--food:#d9b84a"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Veg Biryani" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span><span class="dish-tag">Family size available</span></div>
+        <div class="dish-art" style="--c1:#a8c686;--c2:#6f9e57;--food:#d9b84a"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Veg Biryani" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span><span class="dish-tag">Family size available</span></div>
         <div class="dish-body"><h3>Veg Biryani</h3><p>Rice with mixed vegetables and mild spices, served with raita and salan.</p>
         <div class="dish-meta"><span class="spice">&#9679;&#9679;</span> Medium <span>&middot;</span> Serves 1 to 2</div>
-        <div class="dish-foot"><span class="price">&#8377;260</span><button type="button" class="add-btn" data-name="Veg Biryani" data-price="260">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 260">&#8377;260</span><button type="button" class="add-btn" data-name="Veg Biryani" data-price="260">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="breads" data-reveal>
-        <div class="dish-art" style="--c1:#f3e2bb;--c2:#e0c48d;--food:#eed9ae"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Butter Naan" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#f3e2bb;--c2:#e0c48d;--food:#eed9ae"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Butter Naan" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Butter Naan</h3><p>Soft tandoor naan with butter on top. Made fresh when you order.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> No spice <span>&middot;</span> 1 piece</div>
-        <div class="dish-foot"><span class="price">&#8377;60</span><button type="button" class="add-btn" data-name="Butter Naan" data-price="60">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 60">&#8377;60</span><button type="button" class="add-btn" data-name="Butter Naan" data-price="60">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="breads" data-reveal>
-        <div class="dish-art" style="--c1:#ecd3a0;--c2:#d4af6e;--food:#e6cc96"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Garlic Naan" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#ecd3a0;--c2:#d4af6e;--food:#e6cc96"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Garlic Naan" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Garlic Naan</h3><p>Naan with garlic and coriander. Best with butter chicken or dal.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> No spice <span>&middot;</span> 1 piece</div>
-        <div class="dish-foot"><span class="price">&#8377;80</span><button type="button" class="add-btn" data-name="Garlic Naan" data-price="80">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 80">&#8377;80</span><button type="button" class="add-btn" data-name="Garlic Naan" data-price="80">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="breads" data-reveal>
-        <div class="dish-art" style="--c1:#f8ecd2;--c2:#e8d5a8;--food:#f6ead0"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Jeera Rice" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#f8ecd2;--c2:#e8d5a8;--food:#f6ead0"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Jeera Rice" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Jeera Rice</h3><p>Basmati rice tossed with jeera in ghee. Light and goes with any curry.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Mild <span>&middot;</span> Serves 2</div>
-        <div class="dish-foot"><span class="price">&#8377;180</span><button type="button" class="add-btn" data-name="Jeera Rice" data-price="180">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 180">&#8377;180</span><button type="button" class="add-btn" data-name="Jeera Rice" data-price="180">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="sweet" data-reveal>
-        <div class="dish-art" style="--c1:#d98a4b;--c2:#a85a24;--food:#c97a3a"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Double ka Meetha" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span><span class="dish-tag">Hyderabad special</span></div>
+        <div class="dish-art" style="--c1:#d98a4b;--c2:#a85a24;--food:#c97a3a"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Double ka Meetha" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span><span class="dish-tag">Hyderabad special</span></div>
         <div class="dish-body"><h3>Double ka Meetha</h3><p>Bread pudding with rabri and nuts. Sweet, soft and served warm.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Sweet <span>&middot;</span> Serves 1</div>
-        <div class="dish-foot"><span class="price">&#8377;140</span><button type="button" class="add-btn" data-name="Double ka Meetha" data-price="140">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 140">&#8377;140</span><button type="button" class="add-btn" data-name="Double ka Meetha" data-price="140">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="sweet" data-reveal>
-        <div class="dish-art" style="--c1:#fdf3e0;--c2:#f0dcae;--food:#fdf6e3"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Sweet Lassi" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#fdf3e0;--c2:#f0dcae;--food:#fdf6e3"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Sweet Lassi" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Sweet Lassi</h3><p>Thick curd drink with a little sugar and malai on top. Cools down spicy food.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Sweet <span>&middot;</span> 300 ml</div>
-        <div class="dish-foot"><span class="price">&#8377;120</span><button type="button" class="add-btn" data-name="Sweet Lassi" data-price="120">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 120">&#8377;120</span><button type="button" class="add-btn" data-name="Sweet Lassi" data-price="120">Add +</button></div></div>
       </article>
       <article class="dish" data-cat="sweet" data-reveal>
-        <div class="dish-art" style="--c1:#cfe8b8;--c2:#93c46d;--food:#e4f2cf"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Fresh Lime Soda" loading="lazy" decoding="async" onerror="this.remove()"><span class="veg-dot"><i></i></span></div>
+        <div class="dish-art" style="--c1:#cfe8b8;--c2:#93c46d;--food:#e4f2cf"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=640&q=70" alt="Sample photo of Fresh Lime Soda" loading="lazy" decoding="async" onerror="this.closest('.dish-art').classList.add('image-fallback');this.remove()"><span class="veg-dot"><i></i></span></div>
         <div class="dish-body"><h3>Fresh Lime Soda</h3><p>Lime, soda and your choice of sweet, salted or mixed. Very refreshing.</p>
         <div class="dish-meta"><span class="spice">&#9679;</span> Fresh <span>&middot;</span> 300 ml</div>
-        <div class="dish-foot"><span class="price">&#8377;90</span><button type="button" class="add-btn" data-name="Fresh Lime Soda" data-price="90">Add +</button></div></div>
+        <div class="dish-foot"><span class="price" aria-label="Price rupees 90">&#8377;90</span><button type="button" class="add-btn" data-name="Fresh Lime Soda" data-price="90">Add +</button></div></div>
       </article>
     </div>
     <p class="menu-note">Sample prices only. Food photos are from Unsplash and are free to use. If a photo does not load, a drawn plate shows in its place. In a real page, the restaurant can change dishes and prices any time.</p>
@@ -975,6 +1001,11 @@ footer a{color:var(--green)}
 </section>
 
 <!-- VISIT -->
+
+<section class="premium-experience">
+ <div class="wrap experience-wrap"><div><p class="kicker">More than a meal</p><h2>The Spice Route Experience</h2></div><div class="experience-grid"><div><b>✦</b><strong>Fresh &amp; quality</strong><span>Handpicked ingredients</span></div><div><b>♨</b><strong>Made to order</strong><span>Cooked fresh for you</span></div><div><b>♡</b><strong>Family friendly</strong><span>Made for sharing</span></div><div><b>✧</b><strong>Hyderabad specials</strong><span>Local favourites</span></div></div></div>
+</section>
+
 <section id="visit" class="section-alt">
   <div class="wrap">
     <div class="section-head" data-reveal>
@@ -1742,5 +1773,172 @@ window.addEventListener("scroll",function(){
 },{passive:true});
 })();
 </script>
+
+<style id="premium-redesign">
+:root{color-scheme:light;--bg:#f7f0e4;--bg2:#efe4d2;--card:#fffaf1;--ink:#2d1b12;--muted:#78685a;--line:#e2d1b8;--green:#14513a;--green-dark:#0b3024;--green-deep:#061f18;--red:#9c3d1f;--saffron:#e6a52e;--saffron-soft:#fff0cf;--shadow:0 22px 60px rgba(35,22,12,.15);--shadow-sm:0 12px 30px rgba(35,22,12,.09)}
+body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.65}
+.wrap{max-width:1240px;padding-left:26px;padding-right:26px}section{padding:94px 0;scroll-margin-top:100px}.section-alt{background:var(--green-deep);color:#fff8eb}.section-alt .section-head p:not(.kicker){color:#d7c9b4}.section-head{margin-bottom:42px}.section-head h2,.story-copy h2,.experience-wrap h2{font-size:clamp(34px,4.5vw,54px);letter-spacing:-.035em;color:inherit}.kicker{color:#b36a20;letter-spacing:.19em;font-size:11px}.topbar{box-shadow:0 8px 30px #071b1430}.demo-strip{background:#d99a2d;color:#2b1a08;letter-spacing:.02em}.nav{background:rgba(6,31,24,.97);border:0;backdrop-filter:blur(18px)}.nav-in{min-height:78px}.brand{font-size:22px;color:#fff}.brand small{color:#d9c9a9}.brand-mark{background:radial-gradient(circle at 50% 42%,#f6d17b 0 28%,#e6a52e 29% 47%,#fff0cf 48% 61%,#14513a 62% 100%);border:1px solid #f3d28a}.nav-links a{color:#f8efdf;border-radius:999px;padding:10px 14px;font-size:13px}.nav-links a:hover{background:#ffffff18;color:#ffd27a}.nav-cta{background:linear-gradient(135deg,#f4c45b,#d98b1e);color:#251606!important}.hero{min-height:640px;display:flex;align-items:center;position:relative;isolation:isolate;padding:86px 0 105px;background:linear-gradient(90deg,rgba(3,19,14,.94) 0%,rgba(5,29,21,.82) 45%,rgba(5,29,21,.2) 100%),radial-gradient(ellipse at 78% 45%,#a45d1d 0%,#173c2b 36%,#061f18 75%);color:#fff7e8}.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.23;background:repeating-linear-gradient(135deg,transparent 0 38px,#e9b75a12 39px 40px)}.hero-grid{grid-template-columns:1.05fr .95fr;gap:32px}.hero h1{font-size:clamp(48px,6.2vw,78px);line-height:1.02;letter-spacing:-.055em;max-width:680px}.hero h1 .accent{background:linear-gradient(100deg,#f7d88e,#e7a42b,#f8e9c6);-webkit-background-clip:text;background-clip:text}.hero-sub{color:#e5d8c4;max-width:570px;font-size:18px}.sample-badge{background:#fff3d51a;color:#f8d78d;border:1px solid #f2ce7b55}.hero-fact{background:#fffaf10d;border:1px solid #fff4d533;backdrop-filter:blur(12px);box-shadow:none}.hero-fact b{color:#fff1d1}.hero-fact span{color:#d9cbb6}.btn{border-radius:999px;letter-spacing:.01em}.btn-saffron{background:linear-gradient(135deg,#f5c45c,#d88a1d);color:#261807;box-shadow:0 12px 28px #d88a1d40}.btn-green{background:linear-gradient(135deg,#1d7650,#0c422e)}.btn-ghost{color:#fff7e8;border-color:#f2dfbd;background:#ffffff0a}.plate-svg{filter:drop-shadow(0 30px 45px #0009)}.float-card{background:#fffaf1;color:#2d1b12;border:1px solid #e7d6b9}.dish-marquee{background:#e6a52e;border:0;padding:16px 0}.dish-marquee-track{color:#2b1a08;font-weight:700;letter-spacing:.05em}.dish-marquee-track span:nth-child(even){color:#fff5d9}
+#choice{background:linear-gradient(180deg,#f7f0e4,#f1e5d3)}.choice-card,.visit-card,.review-card,.faq-item{background:#fffaf1;border:1px solid #e8d7bd;border-radius:24px;box-shadow:var(--shadow-sm)}.choice-card{padding:34px;position:relative;overflow:hidden}.choice-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(#e8ad3c,#a94b21)}.choice-card h3{font-size:29px}.choice-card.take{background:linear-gradient(145deg,#fff9ef,#f4e4d0)}.choice-icon{background:#f2e5cf;border-radius:18px;width:68px;height:68px;display:grid;place-items:center}.menu-grid{gap:22px}.dish{background:#fffaf1;border:1px solid #e5d3b8;border-radius:20px;overflow:hidden;box-shadow:0 12px 30px #2d1b1210}.dish-art{height:205px;background:radial-gradient(circle at 50% 60%,#e9b65e,#a94c1e 75%);overflow:hidden}.dish-art img{transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .7s}.dish:hover .dish-art img{transform:scale(1.1);filter:saturate(1.1)}.dish-body{padding:18px}.dish-body h3{font-size:20px}.dish-tag{border-radius:999px;background:#f4c65e;color:#321d09}.menu-tab{border-radius:999px;padding:10px 18px;background:#efe4d2;color:#56331c;border:1px solid #dfc9a8}.menu-tab.active{background:var(--green);color:#fff;box-shadow:0 8px 20px #14513a35}.add-btn{border-radius:999px;background:var(--green);color:white;padding:8px 16px}.tray{background:#08271d;color:#fff;border:1px solid #d9a342;box-shadow:0 -10px 36px #071b1440}.tray .btn{background:#e6a52e;color:#241606}
+#book{background:#f4eadb}.flow-panel,.booking-panel,.order-panel,.phone,.chat-panel{border-radius:26px!important;box-shadow:var(--shadow)!important;border:1px solid #e8d5b7!important}.flow-toggle{background:#eadcc6;border-radius:999px;padding:6px}.flow-toggle button{border-radius:999px}.stepper button,.qty-ctrl button{border-radius:12px}.summary-box{background:#f5ead8;border:1px solid #e4cfad;border-radius:16px}.success-box{border-radius:20px}.chat{border-radius:30px;overflow:hidden}.chat-head{background:#0d513b}.chat-chip{border-radius:999px}.reviews-track{gap:22px}.review-card{padding:25px}.faq-item{margin-bottom:12px;padding:4px 18px}.faq-item summary{font-weight:750}.faq-item[open]{border-color:#d9a342;box-shadow:var(--shadow)}#visit{background:#eee1cf}.visit-card{padding:30px}footer{background:#061f18;color:#d8cbb8;border:0;padding:64px 0 28px}footer h3,footer h4{color:#fff0d0}footer a{color:#e9b64c}.footer-bottom{border-color:#ffffff25;color:#c5b49b}
+.premium-story{background:#f8f0e4;position:relative;overflow:hidden}.story-layout{display:grid;grid-template-columns:1fr 1.1fr .62fr;align-items:center;gap:38px}.story-photo{min-height:410px;border-radius:26px 110px 26px 26px;position:relative;overflow:hidden;background:linear-gradient(180deg,#071e1270,#071e12a8),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:var(--shadow)}.story-photo-caption{position:absolute;left:28px;bottom:28px;color:#fff;display:grid;gap:8px}.story-photo-caption span{font-size:10px;letter-spacing:.2em;color:#f2c66b;font-weight:800}.story-photo-caption strong{font:700 30px/1.1 Georgia,serif}.story-copy h2{color:#2d1b12;margin-bottom:18px}.story-copy>p:not(.kicker){color:#69584a;font-size:17px}.story-points{display:grid;gap:8px;margin:22px 0 26px;color:#14513a;font-weight:700}.story-stats{display:grid;gap:12px}.story-stats div{padding:18px 16px;border-left:2px solid #d99a2d;background:#fffaf1;border-radius:0 14px 14px 0;box-shadow:var(--shadow-sm)}.story-stats b{display:block;font:700 27px Georgia,serif;color:#9d461f}.story-stats span{font-size:12px;color:#78685a}.premium-chefs{background:#09271d}.premium-chefs .section-head h2{color:#fff2dc}.chef-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.chef-card{text-align:center;padding:28px 20px;border:1px solid #ffffff25;border-radius:22px;background:linear-gradient(145deg,#ffffff12,#ffffff06);backdrop-filter:blur(12px);transition:transform .45s,background .45s}.chef-card:hover{transform:translateY(-10px);background:#ffffff18}.chef-avatar{width:112px;height:112px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font:700 28px Georgia,serif;color:#fff;border:4px solid #e6b34c;box-shadow:0 12px 30px #0005}.chef-one{background:radial-gradient(circle at 35% 30%,#d7aa7c,#6c3b24 55%,#18271e)}.chef-two{background:radial-gradient(circle at 35% 30%,#d5a276,#473026 55%,#101f19)}.chef-three{background:radial-gradient(circle at 35% 30%,#efc29b,#8b5036 55%,#17281e)}.chef-card h3{color:#fff0d5;font-size:22px}.chef-card p{color:#e6b34c;font-weight:700}.chef-card small{color:#d0c2ac}.premium-experience{background:#efe3d1;padding:58px 0}.experience-wrap{display:grid;grid-template-columns:.7fr 1.3fr;align-items:center;gap:38px}.experience-wrap h2{font-size:clamp(30px,3vw,42px);color:#2d1b12}.experience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.experience-grid>div{display:grid;justify-items:center;text-align:center;gap:6px;padding:20px 12px;background:#fffaf1;border:1px solid #e4d1b2;border-radius:18px;box-shadow:var(--shadow-sm)}.experience-grid b{font-size:27px;color:#bd741f}.experience-grid strong{font-size:13px}.experience-grid span{font-size:11px;color:#78685a}
+/* Premium reveal and interaction layer */
+[data-reveal]{transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.dish,.choice-card,.chef-card,.experience-grid>div{will-change:transform}.dish:hover,.choice-card:hover{transform:translateY(-8px)}.dish-art.image-fallback:after{content:"✦  Freshly prepared";position:absolute;inset:auto 12px 12px auto;color:#fff;background:#09271ddd;padding:7px 12px;border-radius:99px;font-size:11px;letter-spacing:.05em}.dish-art.image-fallback{background:radial-gradient(ellipse at 50% 55%,#f6d27d 0 20%,#bd6a24 48%,#522916 100%)}.dish-art.image-fallback:before{content:"✧";position:absolute;inset:0;display:grid;place-items:center;font-size:70px;color:#fff4d5aa}
+@media(max-width:980px){.story-layout{grid-template-columns:1fr 1fr}.story-stats{grid-column:1/-1;grid-template-columns:repeat(4,1fr)}.experience-wrap{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr 1fr}.nav-links{gap:0}.nav-links a{padding:8px}}
+@media(max-width:700px){.wrap{padding-left:18px;padding-right:18px}section{padding:64px 0}.nav-in{min-height:66px;flex-wrap:wrap;gap:4px;padding-top:8px;padding-bottom:8px}.brand{font-size:18px}.nav-links{width:100%;overflow-x:auto;white-space:nowrap;margin:0;justify-content:flex-start;padding-bottom:3px}.nav-links a{font-size:12px;padding:8px 11px}.hero{padding:58px 0 70px;min-height:0}.hero-grid{grid-template-columns:1fr;gap:20px}.hero h1{font-size:clamp(42px,12vw,62px)}.hero-art{max-width:460px;margin:0 auto}.story-layout{grid-template-columns:1fr}.story-photo{min-height:300px;border-radius:24px 80px 24px 24px}.story-stats{grid-template-columns:repeat(2,1fr)}.chef-grid{grid-template-columns:1fr}.chef-card{display:grid;grid-template-columns:82px 1fr;column-gap:16px;text-align:left;align-items:center;padding:16px}.chef-avatar{width:76px;height:76px;grid-row:span 3;margin:0;font-size:20px}.experience-grid{grid-template-columns:repeat(2,1fr)}.dish-art{height:175px}.choice-grid{grid-template-columns:1fr}.hero-facts{grid-template-columns:1fr 1fr}.footer-grid{gap:26px}}
+@media(prefers-reduced-motion:reduce){.chef-card,.dish,.choice-card{transition:none!important;transform:none!important}}
+</style>
+<script id="premium-interactions">
+(function(){
+  'use strict';
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Add subtle pointer depth only on fine-pointer devices; no existing handlers are replaced.
+  if(!reduce && window.matchMedia && window.matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.dish,.chef-card,.choice-card').forEach(function(card){
+      card.addEventListener('pointermove',function(e){var r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='translateY(-7px) perspective(900px) rotateX('+(-y*3)+'deg) rotateY('+(x*3)+'deg)';});
+      card.addEventListener('pointerleave',function(){card.style.transform='';});
+    });
+  }
+  // Scroll progress indicator and active navigation state.
+  var bar=document.createElement('div');bar.className='premium-scroll-progress';bar.setAttribute('aria-hidden','true');bar.style.cssText='position:fixed;top:0;left:0;height:3px;width:0;z-index:999;background:linear-gradient(90deg,#e6a52e,#f7d88e);box-shadow:0 0 12px #e6a52e80;pointer-events:none';document.body.appendChild(bar);
+  var links=[].slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  function update(){var max=document.documentElement.scrollHeight-window.innerHeight;bar.style.width=(max>0?window.scrollY/max*100:0)+'%';var current='';document.querySelectorAll('main section[id]').forEach(function(sec){if(sec.getBoundingClientRect().top<innerHeight*.38)current=sec.id;});links.forEach(function(a){a.classList.toggle('nav-current',a.getAttribute('href')==='#'+current);});}
+  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
+  // Stagger entrance for newly added editorial cards while preserving original reveal observer.
+  if(!reduce && 'IntersectionObserver' in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('premium-in');io.unobserve(entry.target);}});},{threshold:.12});document.querySelectorAll('.chef-card,.experience-grid>div,.story-stats>div').forEach(function(el,i){el.style.transitionDelay=(i%4)*85+'ms';io.observe(el);});}
+  // Keep missing remote images visually intentional, with a warm local CSS fallback.
+  document.querySelectorAll('.dish-art img').forEach(function(img){img.addEventListener('error',function(){var box=img.closest('.dish-art');if(box)box.classList.add('image-fallback');},{once:true});});
+})();
+</script>
+<style>.nav-links a.nav-current{color:#f6c65d!important;background:#ffffff13}.premium-in{animation:premiumRise .7s cubic-bezier(.2,.7,.2,1) both}@keyframes premiumRise{from{opacity:.35;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+</style>
+
+
+<style id="premium-white-theme-refinement">
+/* Premium light restaurant palette: warm white, ivory, charcoal and restrained gold */
+:root{
+  color-scheme:light!important;
+  --bg:#ffffff!important;
+  --bg2:#fbf8f2!important;
+  --card:#ffffff!important;
+  --ink:#24211d!important;
+  --muted:#625c54!important;
+  --line:#e9e1d5!important;
+  --green:#8b5a20!important;
+  --green-dark:#684016!important;
+  --green-deep:#211b16!important;
+  --saffron:#d99a2b!important;
+  --saffron-soft:#fff2d8!important;
+  --shadow:0 18px 48px rgba(48,34,18,.12)!important;
+  --shadow-sm:0 8px 24px rgba(48,34,18,.08)!important;
+}
+@media(prefers-color-scheme:dark){
+  :root{color-scheme:light!important;--bg:#fff!important;--bg2:#fbf8f2!important;--card:#fff!important;--ink:#24211d!important;--muted:#625c54!important;--line:#e9e1d5!important}
+}
+body{background:#fff!important;color:#24211d!important}
+.section-alt,#choice,#menu,#reviews,#faq{background:#fff!important;color:#24211d!important}
+.section-alt .section-head p:not(.kicker){color:#625c54!important}
+.section-head h2,.story-copy h2,.experience-wrap h2{color:#29231d!important}
+.kicker{color:#9b5d18!important}
+.nav{background:rgba(35,29,23,.97)!important}
+.nav-links a{color:#fff8ed!important}
+.nav-links a:hover,.nav-links a.nav-current{background:#ffffff18!important;color:#f4c66b!important}
+.brand{color:#fff!important}
+.brand small{color:#e8d7b9!important}
+.brand-mark{background:radial-gradient(circle at 50% 42%,#f6d17b 0 28%,#d99a2b 29% 47%,#fff0cf 48% 61%,#4d3823 62% 100%)!important}
+.demo-strip{background:#f1d49c!important;color:#493015!important}
+.nav-cta,.btn-saffron{background:linear-gradient(135deg,#f5cc76,#d99a2b)!important;color:#2c2114!important}
+.btn-green,.add-btn,.menu-tab.active{background:#8b5a20!important;border-color:#8b5a20!important;color:#fff!important}
+.btn-green:hover,.add-btn:hover,.menu-tab.active:hover{background:#704516!important}
+.btn-outline{color:#79501d!important;border-color:#c99a51!important}
+.hero{
+  background:
+    linear-gradient(90deg,rgba(27,22,17,.88) 0%,rgba(31,25,18,.72) 48%,rgba(31,25,18,.18) 100%),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=88") center/cover no-repeat!important;
+  color:#fffaf1!important;
+}
+.hero h1,.hero h1 .accent{color:#fff4dc!important;background:none!important;-webkit-text-fill-color:initial!important}
+.hero h1 .accent{text-shadow:0 3px 22px #0008!important}
+.hero-sub{color:#fff0d9!important}
+.hero-fact{background:#211a14a8!important;border:1px solid #fff4d455!important}
+.hero-fact b{color:#fff!important}.hero-fact span{color:#f2dfc3!important}
+.sample-badge{background:#211a1499!important;color:#ffe0a0!important}
+.hero::after{background:radial-gradient(circle,rgba(217,154,43,.16),transparent 68%)!important}
+.dish-marquee{background:#f3dfbd!important;color:#4a3219!important;border-block:1px solid #e5c995!important}
+.dish-marquee-track,.dish-marquee-track span:nth-child(even){color:#4a3219!important}
+.dish{background:#fff!important;border-color:#e9dfd0!important}
+.dish-body{background:#fff!important;color:#28231e!important}
+.dish-body h3{color:#28231e!important}
+.dish-body p,.dish-meta{color:#625c54!important}
+.dish-foot{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding-top:12px!important;margin-top:8px!important;border-top:1px solid #eee5d8!important}
+.price{
+  display:inline-flex!important;align-items:center!important;min-height:40px!important;
+  color:#261f18!important;font-size:24px!important;font-weight:850!important;
+  letter-spacing:-.025em!important;white-space:nowrap!important;
+}
+.price::before{content:"Price ";font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8b7354;margin-right:7px}
+.add-btn{font-weight:800!important;min-width:88px!important}
+.menu-note{color:#625c54!important}
+#book{background:#fbf8f2!important}
+.flow-toggle{background:#eee5d8!important}
+.flow-toggle button.active{background:#8b5a20!important;color:#fff!important}
+.flow-toggle button{color:#45382a!important}
+.flow-card,.booking-panel,.order-panel,.phone,.chat-panel{background:#fff!important;color:#29231d!important}
+.chat-head{background:#6b4b2c!important;color:#fff!important}
+.chat-chip{background:#fff!important;color:#513a23!important;border:1px solid #e4d3b8!important}
+.summary-box{background:#fbf5eb!important;color:#30271e!important;border-color:#e8d7bd!important}
+.tray{background:#29221b!important;color:#fff!important;border:1px solid #d6a44e!important}
+.tray .btn{background:#e4ad4e!important;color:#2b2116!important}
+.choice-card,.visit-card,.review-card,.faq-item{background:#fff!important;color:#29231d!important;border:1px solid #e9e1d5!important}
+.choice-card:before{background:linear-gradient(#e8ad3c,#a94b21)!important}
+.choice-card h3,.visit-card h3{color:#29231d!important}
+.choice-card>p,.visit-card .sub,.loc-line span{color:#625c54!important}
+.hours-table td{color:#342d25!important;border-color:#eee5d9!important}
+.hours-table tr.today td{color:#925b1b!important}
+.hours-table tr.today td:first-child::after{color:#a94b21!important}
+.loc-line{color:#342d25!important;border-color:#eee5d9!important}
+#visit{
+  position:relative!important;isolation:isolate!important;
+  background:
+    linear-gradient(90deg,rgba(30,24,18,.82),rgba(30,24,18,.60)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2200&q=88") center/cover fixed no-repeat!important;
+  color:#fffaf2!important;
+}
+#visit .section-head h2,#visit .section-head p{color:#fffaf2!important}
+#visit .section-head .kicker{color:#ffd88e!important}
+#visit .visit-card{
+  background:rgba(255,255,255,.97)!important;color:#29231d!important;
+  border:1px solid rgba(255,255,255,.8)!important;
+  box-shadow:0 18px 45px rgba(0,0,0,.20)!important;
+  backdrop-filter:blur(8px)!important;
+}
+#visit .visit-card h3{color:#29231d!important}
+#visit .visit-card .sub{color:#625c54!important}
+#visit .hours-table td,#visit .loc-line{color:#342d25!important}
+#visit .hours-table td:last-child{color:#4c3822!important}
+#visit .hours-table tr.today td{color:#8b5a20!important}
+#visit .loc-line span{color:#625c54!important}
+#visit .loc-line b{color:#29231d!important}
+#visit .open-pill{background:#fff4df!important;color:#704516!important;border-color:#e4c58f!important}
+#faq{background:#fff!important}
+.faq-item summary{color:#29231d!important}
+.faq-item .faq-body{color:#625c54!important}
+footer{background:#29221b!important;color:#e9dfd0!important}
+footer h3,footer h4{color:#fff2d7!important}
+footer a{color:#f3c875!important}
+.footer-bottom{color:#cdbda7!important;border-color:#ffffff28!important}
+.premium-experience{background:#fbf8f2!important;color:#29231d!important}
+.experience-grid>div{background:#fff!important;border:1px solid #e9e1d5!important;color:#29231d!important}
+.experience-grid>div span{color:#625c54!important}
+@media(max-width:700px){
+  #visit{background-attachment:scroll!important}
+  .hero{background-position:58% center!important}
+  .dish-foot{align-items:center!important}
+  .price{font-size:22px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  #visit{background-attachment:scroll!important}
+}
+</style>
+
 </body>
 </html>
